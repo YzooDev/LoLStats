@@ -1,0 +1,1 @@
+riot_api_key = "RGAPI-d71a5707-7e68-4f8e-aae0-45eca6f65202";
